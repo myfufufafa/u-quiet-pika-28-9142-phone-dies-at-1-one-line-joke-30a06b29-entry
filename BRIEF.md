@@ -96,7 +96,7 @@ Alasan menang: ritual paling universal (alarm 6 a.m. — dikenali instan, kriter
 - [x] Entry memenuhi gate RULES.txt (100 karakter, 1–140, satu baris, UTF-8)
 - [x] main.py 2× byte-identik (sha256: 31f4a453bcdb3e140cdc08e89aaa55e5af407dce3d0515138a20671ba820bd41)
 - [x] Revisi via edit (≥2 pesan write/edit, file final bukan 1× tulis)
-- [x] Kit check lolos (dijalankan sebelum laporan; hasil di laporan builder)
+- [x] Kit check lokal: 5 pass (competition_open, snapshot, license_osi, entrypoint, repo_created_after_open) / 1 fail (transcripts_present — wajar, bundle dibuat saat submit oleh chat utama) / sisanya skip + 3 submission-phase (repo_owner, source_bundle, duplicate_snapshot — normal pre-submit)
 - [x] `git status` bersih, tanpa file kit ter-commit (kit/ + kit.tar.gz di .gitignore — TIDAK di-commit)
 - [x] BRIEF.md lengkap (semua seksi A–F terisi)
 - [x] CANDIDATES.md ada (bounty teks)
